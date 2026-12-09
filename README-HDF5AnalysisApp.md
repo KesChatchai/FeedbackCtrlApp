@@ -35,7 +35,7 @@ theoretical m/z values of the target ion.
 3. Open the relevant `.mlapp` file using MATLAB App Designer, or run the documented launcher if provided.
 4. Test the application using the provided example dataset before analysing experimental data.
 
-```bash git clone https://github.com/REPLACE\_USERNAME/HDF5\_AnalysisApp.git```
+```bash git clone https://github.com/REPLACE\_USERNAME/FeedbackCtrlApp.git```
 
 
 
